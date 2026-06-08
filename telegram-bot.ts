@@ -6,9 +6,9 @@ const TELEGRAM_API = 'https://api.telegram.org'
 // Configuración (se configure en Cloudflare Dashboard)
 const BOT_TOKEN = '7937469883:AAHQi487EpUzHxghFOKp5iDP4cdQgEZ-n44'
 
-// Variables de entorno de Supabase
-const SUPABASE_URL = 'https://lustmwjoizskuzjykuqp.supabase.co'
-const SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imx1c3Rtd2pvaXpza3V6anlrdXFwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODAxMDAyNDYsImV4cCI6MjA5NTY3NjI0Nn0.kYb0LAGJq_axCUCCsktGMQBLb07P_mH4h-JZqw5Vjvw'
+// Variables de entorno - configurar en Cloudflare Dashboard
+const SUPABASE_URL = 'YOUR_SUPABASE_URL'
+const SUPABASE_KEY = 'YOUR_SUPABASE_ANON_KEY'
 
 export interface Env {
   SUPABASE_URL: string
